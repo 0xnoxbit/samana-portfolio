@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1017">
+<meta name="description" content="Samana Paudel — software engineer, curious builder and creator. Explore personal software and creative experiments.">
+<title>Samana Paudel — Independent projects & creative experiments</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f151d'/%3E%3Cpath d='M16 44V20h16l-8 16h24V20' fill='none' stroke='%23d5ff68' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header class="header">
+  <a class="wordmark" href="#top" aria-label="Samana Paudel home"><span class="brand-icon"><i></i><i></i><i></i></span><span>Samana<span class="brand-dot">.</span><small>PAUDEL</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav"><span></span><span></span><span class="sr-only">Toggle navigation</span></button>
+  <nav id="nav" aria-label="Main navigation"><a href="#top" class="nav-item active">Home</a><a href="#projects" class="nav-item">Workshop</a><a href="#about" class="nav-item">About</a><a href="#notes" class="nav-item">Notes</a><a href="#contact" class="nav-item contact-nav">Get in touch</a></nav>
+</header>
+<main id="main">
+<section class="intro" id="top">
+  <div class="intro-main">
+    <div class="eyebrow"><span class="small-line"></span> SOFTWARE ENGINEER &amp; CURIOUS BUILDER</div>
+    <h1>Hi, I'm<br><span>Samana<span class="lime">.</span></span></h1>
+    <h2>I turn ideas into<br>things you can <em>experience.</em></h2>
+    <p>I enjoy building software, exploring emerging technology, and making digital experiences that connect the technical with the creative.</p>
+    <div class="intro-actions"><a class="primary" href="#projects">Visit my workshop</a><a class="secondary" href="#about">A little about me</a></div>
+    <div class="tiny-meta"><span class="dot"></span> Current interests: AI · interactive web · mobile apps</div>
+  </div>
+  <div class="atlas panel" aria-label="Interactive constellation of my interests">
+    <div class="atlas-heading"><div><span class="mono">THE INTEREST ATLAS</span><h3>Always exploring.</h3></div><button id="motion-toggle" class="motion-toggle" aria-label="Pause constellation animation" title="Pause animation"><span class="pause-icon"></span></button></div>
+    <div class="atlas-stage" id="atlas-stage">
+      <canvas id="atlas-canvas" aria-hidden="true"></canvas>
+      <div class="atlas-glow"></div>
+      <div class="atlas-core" aria-hidden="true"><span>SP</span><small>MAKE / LEARN / CREATE</small></div>
+      <button class="node node-web selected" data-node="web" aria-pressed="true"><span class="node-orb web-orb"></span>Web</button>
+      <button class="node node-ai" data-node="ai" aria-pressed="false"><span class="node-orb ai-orb"></span>AI</button>
+      <button class="node node-mobile" data-node="mobile" aria-pressed="false"><span class="node-orb mobile-orb"></span>Mobile</button>
+      <button class="node node-story" data-node="story" aria-pressed="false"><span class="node-orb story-orb"></span>Story</button>
+      <button class="node node-world" data-node="world" aria-pressed="false"><span class="node-orb world-orb"></span>Worlds</button>
+    </div>
+    <div class="atlas-info" aria-live="polite"><div><span id="atlas-category">INTERACTIVE WEB</span><h4 id="atlas-title">Interfaces with a purpose.</h4></div><p id="atlas-text">Exploring responsive, expressive experiences on the web.</p></div>
+  </div>
+</section>
+<div class="signal-strip">
+  <div><div class="strip-num">7<span>+</span></div><div class="strip-copy"><strong>Years in software</strong><small>Building &amp; learning</small></div></div>
+  <div><div class="strip-glyph">⌘</div><div class="strip-copy"><strong>Full-stack mindset</strong><small>From interface to API</small></div></div>
+  <div><div class="strip-glyph orbit-glyph"><i></i></div><div class="strip-copy"><strong>Creative experiments</strong><small>Beyond the usual</small></div></div>
+</div>
+
+<section id="projects" class="section projects">
+  <div class="section-heading"><div><span class="eyebrow"><span class="small-line"></span> THINGS I'M MAKING</span><h2>In my <em>workshop<span class="lime">.</span></em></h2></div></div>
+  <div class="workshop-empty panel">
+    <div class="workshop-symbol" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div><h3>Projects coming soon.</h3><p>I'll share my personal projects here when they're ready.</p></div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-heading"><div><span class="eyebrow"><span class="small-line"></span> A LITTLE CONTEXT</span><h2>Engineer by craft<span class="lime">.</span><br><em>Curious by nature.</em></h2></div></div>
+  <div class="about-layout">
+    <article class="about-card panel"><div class="about-mark"><span>S</span><span>P</span></div><div><p class="about-lede">I'm Samana, a software engineer who enjoys the whole process of bringing an idea to life — from designing the interface to making the underlying systems work.</p><p>Outside my day-to-day technical work, I'm exploring interactive maps, mobile applications, AI-powered tools and digital storytelling. I enjoy experimenting with things that feel personal and useful.</p><p>My background is in computer science and computer engineering, and I like learning by building.</p></div><div class="education"><div><span>MS</span><p>Computer Science<small>University of South Dakota</small></p></div><div><span>BE</span><p>Computer Engineering<small>Tribhuvan University, Nepal</small></p></div></div></article>
+    <article class="skills panel"><div class="skills-head"><h3>Tools I build with</h3><span class="mono">TECH STACK</span></div><div class="stack-tabs" role="group" aria-label="Technology category"><button class="stack-btn selected" data-stack="frontend" aria-pressed="true">Frontend</button><button class="stack-btn" data-stack="backend" aria-pressed="false">Backend</button><button class="stack-btn" data-stack="cloud" aria-pressed="false">Cloud &amp; data</button></div><div id="stack-content" class="stack-content" aria-live="polite"></div><div class="stack-foot"><span class="dot"></span> Exploring new tools through personal projects.</div></article>
+  </div>
+</section>
+<section id="notes" class="section notes">
+  <div class="section-heading"><div><span class="eyebrow"><span class="small-line"></span> TOPICS I EXPLORE</span><h2>The curiosity <em>log<span class="lime">.</span></em></h2><p>Draft learning notes on design, software, and creativity.</p></div></div>
+  <div class="notes-list">
+    <button class="note-row" data-note="interfaces"><div class="note-icon icon-ui"><i></i><i></i><i></i></div><div><span class="mono">FRONTEND / DESIGN</span><h3>Building interfaces that feel alive</h3><p>Designing animation to guide, not distract.</p></div><span class="note-action">Read note <b>+</b></span></button>
+    <button class="note-row" data-note="systems"><div class="note-icon icon-sys"><i></i><i></i><i></i></div><div><span class="mono">SOFTWARE / SYSTEMS</span><h3>Think in systems, build in small steps</h3><p>How small boundaries help complex ideas stay understandable.</p></div><span class="note-action">Read note <b>+</b></span></button>
+    <button class="note-row" data-note="ai"><div class="note-icon icon-ai"><i></i><i></i><i></i></div><div><span class="mono">AI / CREATIVITY</span><h3>Creativity as an experiment</h3><p>Using AI to explore ideas without losing the human voice.</p></div><span class="note-action">Read note <b>+</b></span></button>
+  </div>
+</section>
+<section id="contact" class="section contact-panel panel">
+  <div class="contact-visual" aria-hidden="true"><div></div><div></div><div></div><span>SP<span class="lime">.</span></span></div>
+  <div class="contact-inner"><span class="eyebrow"><span class="small-line"></span> SAY HELLO</span><h2>Let's make<br>something <em>interesting<span class="lime">.</span></em></h2><p>Have an idea, a project, or a technical challenge? I'd love to connect.</p><div class="contact-actions"><a class="primary" href="mailto:paudelsamana99@gmail.com">Email me</a><a class="secondary" href="https://www.linkedin.com/in/samana-paudel" target="_blank" rel="noopener noreferrer">LinkedIn</a><button class="small-button" id="copy-email">Copy email</button></div><p class="copy-status" id="copy-status" aria-live="polite"></p></div>
+</section>
+</main>
+<footer><a class="footer-mark" href="#top">Samana<span class="lime">.</span></a><p>Designed for curiosity. Built to evolve.</p><span>© <span id="year">2026</span> Samana Paudel</span></footer>
+</div>
+<dialog id="detail-dialog" class="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-wrap"><button id="dialog-close" class="dialog-close" aria-label="Close details">×</button><div id="dialog-content"></div></div></dialog>
+</body>
+</html>
