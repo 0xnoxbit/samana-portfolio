@@ -51,10 +51,39 @@
 
 <section id="projects" class="section projects">
   <div class="section-heading"><div><span class="eyebrow"><span class="small-line"></span> THINGS I'M MAKING</span><h2>In my <em>workshop<span class="lime">.</span></em></h2></div></div>
-  <div class="workshop-empty panel">
-    <div class="workshop-symbol" aria-hidden="true"><span></span><span></span><span></span></div>
-    <div><h3>Projects coming soon.</h3><p>I'll share my personal projects here when they're ready.</p></div>
-  </div>
+  <article class="cascade-showcase panel" aria-labelledby="cascade-title">
+    <div class="cascade-content">
+      <div class="cascade-label"><span class="dot" aria-hidden="true"></span> AI &amp; DEVELOPER TOOLS</div>
+      <h3 id="cascade-title">Cascade<span class="lime"> Atlas</span></h3>
+      <p class="cascade-lede">A flight simulator for AI applications.</p>
+      <p class="cascade-desc">What happens if an AI service slows down or stops working? I built Cascade Atlas to explore those failures safely, test backup strategies, and compare the outcomes before real users are affected.</p>
+      <div class="cascade-result">
+        <span class="cascade-result-label">Example: simulated requests completed</span>
+        <div class="cascade-result-numbers"><span>49.4%</span><span class="cascade-arrow" aria-hidden="true">→</span><strong>82.8%</strong></div>
+        <div class="cascade-result-caption"><span>Without safeguards</span><span>With safeguards</span></div>
+        <p>Synthetic experiment, not a real AI performance benchmark.</p>
+      </div>
+      <div class="tags cascade-tags" aria-label="Technologies"><span>React</span><span>TypeScript</span><span>C# / ASP.NET Core</span><span>Simulation</span></div>
+    </div>
+    <div class="cascade-media">
+      <div class="cascade-media-header"><h4>See how it works</h4><span class="mono">1 MIN 15 SEC</span></div>
+      <video class="cascade-video" controls playsinline preload="none" poster="assets/cascade-atlas-preview.jpg" aria-label="Cascade Atlas explainer video with narration and on-screen captions" width="1280" height="720">
+        <source src="assets/cascade-atlas-explainer.mp4" type="video/mp4">
+        Your browser does not support embedded video. <a href="assets/cascade-atlas-explainer.mp4">Download the explainer.</a>
+      </video>
+      <p class="cascade-media-caption">A plain-language walkthrough of the actual interface, with narration and on-screen captions.</p>
+      <details class="cascade-transcript">
+        <summary>Read the video transcript</summary>
+        <p>Imagine a restaurant where the main chef suddenly slows down. Without help, orders pile up. AI applications can have the same problem.</p>
+        <p>Cascade Atlas is a practice lab for AI apps. You can create a pretend problem and see how the system responds without paying for real AI requests.</p>
+        <p>First, choose something to test, like an AI customer support assistant. Then choose a problem. In this example, the main AI service becomes four times slower.</p>
+        <p>Next, turn on protections, like a backup AI service, a limit on repeated attempts, or a spending limit. Then click Run experiment.</p>
+        <p>The lab sends virtual requests through the system. Replay the timeline to watch requests move, and see where the delays and failures build up.</p>
+        <p>Compare the results: how many requests finish, how long they take, and the estimated cost. Here, 49 percent finish without protections and 83 percent with them.</p>
+        <p>These are simulated results, not real-world guarantees. Think of it as a flight simulator for AI: test the problems before your users experience them.</p>
+      </details>
+    </div>
+  </article>
 </section>
 
 <section class="section about" id="about">
