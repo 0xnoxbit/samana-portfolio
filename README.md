@@ -1,4 +1,4 @@
-# Samana Paudel — Personal Website
+#  Personal Website
 
 A responsive, standalone personal website with an animated interest atlas, an asymmetric portfolio design, a skills explorer, learning notes, and contact information. The workshop is intentionally empty until personal projects are ready to share.
 
