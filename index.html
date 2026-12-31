@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b1017">
+<meta name="theme-color" content="#111310">
 <meta name="description" content="Samana Paudel — senior software engineer and curious builder exploring AI, software and developer tools.">
 <title>Samana Paudel — Software, AI & personal projects</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f151d'/%3E%3Cpath d='M16 44V20h16l-8 16h24V20' fill='none' stroke='%23d5ff68' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -12,6 +12,8 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="ambient" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"></div>
 <div class="shell">
 <header class="header">
   <a class="wordmark" href="#top" aria-label="Samana Paudel home"><span class="brand-icon"><i></i><i></i><i></i></span><span>Samana<span class="brand-dot">.</span><small>PAUDEL</small></span></a>
@@ -21,15 +23,15 @@
 <main id="main">
 <section class="intro" id="top">
   <div class="intro-main">
-    <div class="eyebrow"><span class="small-line"></span> SENIOR SOFTWARE ENGINEER &amp; CURIOUS BUILDER</div>
-    <h1>Hi, I'm<br><span>Samana<span class="lime">.</span></span></h1>
-    <h2>I turn ideas into<br>things you can <em>experience.</em></h2>
+    <div class="eyebrow"><span class="small-line"></span> SENIOR SOFTWARE ENGINEER</div>
+    <h1>Hi, I'm <span>Samana<span class="lime">.</span></span></h1>
+    <h2>I turn ideas into things you can <em>experience.</em></h2>
     <p>I enjoy building software, learning about AI, and finding practical ways to make technology more useful for developers.</p>
     <div class="intro-actions"><a class="primary" href="#projects">Visit my workshop</a><a class="secondary" href="#about">A little about me</a></div>
-    <div class="tiny-meta"><span class="dot"></span> Current interests: AI · AI integration · developer tools</div>
+    <div class="tiny-meta"><span class="dot"></span><span>Learning AI · Integrating AI · Building developer tools</span></div>
   </div>
-  <div class="atlas panel" aria-label="Interactive constellation of my interests">
-    <div class="atlas-heading"><div><span class="mono">THE INTEREST ATLAS</span><h3>Always exploring.</h3></div><button id="motion-toggle" class="motion-toggle" aria-label="Pause constellation animation" title="Pause animation"><span class="pause-icon"></span></button></div>
+  <div class="atlas panel tactile" aria-label="Interactive constellation of my interests">
+    <div class="atlas-heading"><div><span class="mono">MY INTERESTS</span><h3>Always exploring.</h3></div><button id="motion-toggle" class="motion-toggle" aria-label="Pause constellation animation" title="Pause animation"><span class="pause-icon"></span></button></div>
     <div class="atlas-stage" id="atlas-stage">
       <canvas id="atlas-canvas" aria-hidden="true"></canvas>
       <div class="atlas-glow"></div>
@@ -43,15 +45,15 @@
     <div class="atlas-info" aria-live="polite"><div><span id="atlas-category">ARTIFICIAL INTELLIGENCE</span><h4 id="atlas-title">Curiosity meets possibility.</h4></div><p id="atlas-text">Learning how AI works, using it in my day-to-day work, and experimenting with what it can do.</p></div>
   </div>
 </section>
-<div class="signal-strip">
+<div class="signal-strip reveal">
   <div><div class="strip-num">7<span>+</span></div><div class="strip-copy"><strong>Years in software</strong><small>Building &amp; learning</small></div></div>
   <div><div class="strip-glyph">⌘</div><div class="strip-copy"><strong>Full-stack mindset</strong><small>From interface to API</small></div></div>
   <div><div class="strip-glyph orbit-glyph"><i></i></div><div class="strip-copy"><strong>AI exploration</strong><small>Learning by building</small></div></div>
 </div>
 
 <section id="projects" class="section projects">
-  <div class="section-heading"><div><span class="eyebrow"><span class="small-line"></span> THINGS I'M MAKING</span><h2>In my <em>workshop<span class="lime">.</span></em></h2></div></div>
-  <article class="cascade-showcase panel" aria-labelledby="cascade-title">
+  <div class="section-heading reveal"><div><span class="eyebrow"><span class="small-line"></span> THINGS I'M MAKING</span><h2>In my <em>workshop<span class="lime">.</span></em></h2></div></div>
+  <article class="cascade-showcase panel tactile reveal" aria-labelledby="cascade-title">
     <div class="cascade-content">
       <div class="cascade-label"><span class="dot" aria-hidden="true"></span> AI &amp; DEVELOPER TOOLS</div>
       <h3 id="cascade-title">Cascade<span class="lime"> Atlas</span></h3>
@@ -87,26 +89,26 @@
 </section>
 
 <section class="section about" id="about">
-  <div class="section-heading"><div><span class="eyebrow"><span class="small-line"></span> A LITTLE CONTEXT</span><h2>Engineer by craft<span class="lime">.</span><br><em>Curious by nature.</em></h2></div></div>
+  <div class="section-heading reveal"><div><span class="eyebrow"><span class="small-line"></span> A LITTLE CONTEXT</span><h2>Engineer by craft<span class="lime">.</span><br><em>Curious by nature.</em></h2></div></div>
   <div class="about-layout">
-    <article class="about-card panel"><div class="about-mark"><span>S</span><span>P</span></div><div><p class="about-lede">I'm Samana, a senior software engineer who enjoys the whole process of bringing an idea to life — from designing the interface to making the underlying systems work.</p><p>Lately, I've been spending more time learning how AI works, trying out new tools, and exploring how to integrate AI into software. I'm especially interested in building developer tools that make everyday work a little easier.</p><p>My background is in computer science and computer engineering, and I like learning by building.</p></div><div class="education"><div><span>MS</span><p>Computer Science<small>University of South Dakota</small></p></div><div><span>BE</span><p>Computer Engineering<small>Tribhuvan University, Nepal</small></p></div></div></article>
-    <article class="skills panel"><div class="skills-head"><h3>Tools I build with</h3><span class="mono">TECH STACK</span></div><div class="stack-tabs" role="group" aria-label="Technology category"><button class="stack-btn selected" data-stack="frontend" aria-pressed="true">Frontend</button><button class="stack-btn" data-stack="backend" aria-pressed="false">Backend</button><button class="stack-btn" data-stack="cloud" aria-pressed="false">Cloud &amp; data</button></div><div id="stack-content" class="stack-content" aria-live="polite"></div><div class="stack-foot"><span class="dot"></span> Exploring new tools through personal projects.</div></article>
+    <article class="about-card panel tactile reveal"><div class="about-mark"><span>S</span><span>P</span></div><div><p class="about-lede">I'm Samana, a senior software engineer who enjoys the whole process of bringing an idea to life — from designing the interface to making the underlying systems work.</p><p>Lately, I've been spending more time learning how AI works, trying out new tools, and exploring how to integrate AI into software. I'm especially interested in building developer tools that make everyday work a little easier.</p><p>My background is in computer science and computer engineering, and I like learning by building.</p></div><div class="education"><div><span>MS</span><p>Computer Science<small>University of South Dakota</small></p></div><div><span>BE</span><p>Computer Engineering<small>Tribhuvan University, Nepal</small></p></div></div></article>
+    <article class="skills panel tactile reveal"><div class="skills-head"><h3>Tools I build with</h3><span class="mono">TECH STACK</span></div><div class="stack-tabs" role="group" aria-label="Technology category"><button class="stack-btn selected" data-stack="frontend" aria-pressed="true">Frontend</button><button class="stack-btn" data-stack="backend" aria-pressed="false">Backend</button><button class="stack-btn" data-stack="cloud" aria-pressed="false">Cloud &amp; data</button></div><div id="stack-content" class="stack-content" aria-live="polite"></div><div class="stack-foot"><span class="dot"></span> Exploring new tools through personal projects.</div></article>
   </div>
 </section>
 <section id="notes" class="section notes">
-  <div class="section-heading"><div><span class="eyebrow"><span class="small-line"></span> TOPICS I EXPLORE</span><h2>The curiosity <em>log<span class="lime">.</span></em></h2><p>Draft learning notes on software, AI, and building better tools.</p></div></div>
+  <div class="section-heading reveal"><div><span class="eyebrow"><span class="small-line"></span> TOPICS I EXPLORE</span><h2>The curiosity <em>log<span class="lime">.</span></em></h2><p>Draft learning notes on software, AI, and building better tools.</p></div></div>
   <div class="notes-list">
-    <button class="note-row" data-note="interfaces"><div class="note-icon icon-ui"><i></i><i></i><i></i></div><div><span class="mono">FRONTEND / DESIGN</span><h3>Building interfaces that feel alive</h3><p>Designing animation to guide, not distract.</p></div><span class="note-action">Read note <b>+</b></span></button>
-    <button class="note-row" data-note="systems"><div class="note-icon icon-sys"><i></i><i></i><i></i></div><div><span class="mono">SOFTWARE / SYSTEMS</span><h3>Think in systems, build in small steps</h3><p>How small boundaries help complex ideas stay understandable.</p></div><span class="note-action">Read note <b>+</b></span></button>
-    <button class="note-row" data-note="ai"><div class="note-icon icon-ai"><i></i><i></i><i></i></div><div><span class="mono">AI / DEVELOPER TOOLS</span><h3>AI in the developer workflow</h3><p>Exploring practical ways AI can help us build better software.</p></div><span class="note-action">Read note <b>+</b></span></button>
+    <button class="note-row tactile reveal" data-note="interfaces"><div class="note-icon icon-ui"><i></i><i></i><i></i></div><div><span class="mono">FRONTEND / DESIGN</span><h3>Building interfaces that feel alive</h3><p>Designing animation to guide, not distract.</p></div><span class="note-action">Read note <b>+</b></span></button>
+    <button class="note-row tactile reveal" data-note="systems"><div class="note-icon icon-sys"><i></i><i></i><i></i></div><div><span class="mono">SOFTWARE / SYSTEMS</span><h3>Think in systems, build in small steps</h3><p>How small boundaries help complex ideas stay understandable.</p></div><span class="note-action">Read note <b>+</b></span></button>
+    <button class="note-row tactile reveal" data-note="ai"><div class="note-icon icon-ai"><i></i><i></i><i></i></div><div><span class="mono">AI / DEVELOPER TOOLS</span><h3>AI in the developer workflow</h3><p>Exploring practical ways AI can help us build better software.</p></div><span class="note-action">Read note <b>+</b></span></button>
   </div>
 </section>
-<section id="contact" class="section contact-panel panel">
+<section id="contact" class="section contact-panel panel tactile reveal">
   <div class="contact-visual" aria-hidden="true"><div></div><div></div><div></div><span>SP<span class="lime">.</span></span></div>
-  <div class="contact-inner"><span class="eyebrow"><span class="small-line"></span> SAY HELLO</span><h2>Let's make<br>something <em>interesting<span class="lime">.</span></em></h2><p>Have an idea, a project, or a technical challenge? I'd love to connect.</p><div class="contact-actions"><a class="primary" href="mailto:paudelsamana99@gmail.com">Email me</a><a class="secondary" href="https://www.linkedin.com/in/samana-paudel" target="_blank" rel="noopener noreferrer">LinkedIn</a><button class="small-button" id="copy-email">Copy email</button></div><p class="copy-status" id="copy-status" aria-live="polite"></p></div>
+  <div class="contact-inner"><span class="eyebrow"><span class="small-line"></span> SAY HELLO</span><h2>Let's make<br>something <em>interesting<span class="lime">.</span></em></h2><p>Have an idea, a project, or a technical challenge? I'd love to connect.</p><div class="contact-actions"><a class="primary" href="mailto:paudelsamana99@gmail.com">Email me</a><a class="secondary" href="https://www.linkedin.com/in/samana-paudel" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="secondary" href="https://github.com/0xnoxbit" target="_blank" rel="noopener noreferrer">GitHub</a><button class="small-button" id="copy-email">Copy email</button></div><p class="copy-status" id="copy-status" aria-live="polite"></p></div>
 </section>
 </main>
-<footer><a class="footer-mark" href="#top">Samana<span class="lime">.</span></a><p>Designed for curiosity. Built to evolve.</p><span>© <span id="year">2026</span> Samana Paudel</span></footer>
+<footer><a class="footer-mark" href="#top">Samana<span class="lime">.</span></a><a class="back-top" href="#top">Back to top</a><span>© <span id="year">2026</span> Samana Paudel</span></footer>
 </div>
 <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-wrap"><button id="dialog-close" class="dialog-close" aria-label="Close details">×</button><div id="dialog-content"></div></div></dialog>
 </body>
